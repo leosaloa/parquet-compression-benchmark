@@ -1,0 +1,174 @@
+{
+  "utc": "2026-12-19T23:58:25.562201+00:00",
+  "os": "Linux",
+  "architecture": "x86_64",
+  "python": "3.12.16",
+  "pyarrow": "20.0.0",
+  "rows": 500000,
+  "rounds": 8,
+  "seed": 42,
+  "group_size": 65536,
+  "levels": {
+    "snappy": null,
+    "zstd": 3
+  },
+  "warmups_per_codec": 1,
+  "median": {
+    "snappy": {
+      "bytes": 7490393.0,
+      "write_ms": 82.1561505,
+      "read_ms": 19.119977
+    },
+    "zstd": {
+      "bytes": 5100065.0,
+      "write_ms": 113.9915435,
+      "read_ms": 18.17778
+    }
+  },
+  "samples": [
+    {
+      "round": 1,
+      "codec": "snappy",
+      "footer_codec": "SNAPPY",
+      "groups": 8,
+      "bytes": 7490393,
+      "write_ms": 75.457262,
+      "read_ms": 20.914483
+    },
+    {
+      "round": 1,
+      "codec": "zstd",
+      "footer_codec": "ZSTD",
+      "groups": 8,
+      "bytes": 5100065,
+      "write_ms": 99.917921,
+      "read_ms": 18.139898
+    },
+    {
+      "round": 2,
+      "codec": "zstd",
+      "footer_codec": "ZSTD",
+      "groups": 8,
+      "bytes": 5100065,
+      "write_ms": 117.038619,
+      "read_ms": 18.38695
+    },
+    {
+      "round": 2,
+      "codec": "snappy",
+      "footer_codec": "SNAPPY",
+      "groups": 8,
+      "bytes": 7490393,
+      "write_ms": 80.641559,
+      "read_ms": 24.22206
+    },
+    {
+      "round": 3,
+      "codec": "snappy",
+      "footer_codec": "SNAPPY",
+      "groups": 8,
+      "bytes": 7490393,
+      "write_ms": 103.119695,
+      "read_ms": 19.883822
+    },
+    {
+      "round": 3,
+      "codec": "zstd",
+      "footer_codec": "ZSTD",
+      "groups": 8,
+      "bytes": 5100065,
+      "write_ms": 121.877687,
+      "read_ms": 18.803577
+    },
+    {
+      "round": 4,
+      "codec": "zstd",
+      "footer_codec": "ZSTD",
+      "groups": 8,
+      "bytes": 5100065,
+      "write_ms": 116.778294,
+      "read_ms": 18.215662
+    },
+    {
+      "round": 4,
+      "codec": "snappy",
+      "footer_codec": "SNAPPY",
+      "groups": 8,
+      "bytes": 7490393,
+      "write_ms": 90.558126,
+      "read_ms": 16.546229
+    },
+    {
+      "round": 5,
+      "codec": "snappy",
+      "footer_codec": "SNAPPY",
+      "groups": 8,
+      "bytes": 7490393,
+      "write_ms": 83.670742,
+      "read_ms": 17.714808
+    },
+    {
+      "round": 5,
+      "codec": "zstd",
+      "footer_codec": "ZSTD",
+      "groups": 8,
+      "bytes": 5100065,
+      "write_ms": 145.555629,
+      "read_ms": 19.484933
+    },
+    {
+      "round": 6,
+      "codec": "zstd",
+      "footer_codec": "ZSTD",
+      "groups": 8,
+      "bytes": 5100065,
+      "write_ms": 111.204793,
+      "read_ms": 17.544986
+    },
+    {
+      "round": 6,
+      "codec": "snappy",
+      "footer_codec": "SNAPPY",
+      "groups": 8,
+      "bytes": 7490393,
+      "write_ms": 80.431303,
+      "read_ms": 18.356132
+    },
+    {
+      "round": 7,
+      "codec": "snappy",
+      "footer_codec": "SNAPPY",
+      "groups": 8,
+      "bytes": 7490393,
+      "write_ms": 73.423036,
+      "read_ms": 22.04289
+    },
+    {
+      "round": 7,
+      "codec": "zstd",
+      "footer_codec": "ZSTD",
+      "groups": 8,
+      "bytes": 5100065,
+      "write_ms": 96.377188,
+      "read_ms": 17.677264
+    },
+    {
+      "round": 8,
+      "codec": "zstd",
+      "footer_codec": "ZSTD",
+      "groups": 8,
+      "bytes": 5100065,
+      "write_ms": 99.414628,
+      "read_ms": 17.875373
+    },
+    {
+      "round": 8,
+      "codec": "snappy",
+      "footer_codec": "SNAPPY",
+      "groups": 8,
+      "bytes": 7490393,
+      "write_ms": 94.616346,
+      "read_ms": 16.835977
+    }
+  ]
+}
